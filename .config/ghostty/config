@@ -1,0 +1,43 @@
+quit-after-last-window-closed = true
+
+font-family = Monaco
+font-style = Monaco
+font-size = 13
+
+shell-integration-features = no-cursor
+cursor-style = block
+cursor-style-blink = false
+
+#[themes.black]
+#background = "#000000"
+#foreground = "#f0f0f0"
+
+
+# don't open in full screen
+maximize = false
+window-decoration = auto
+window-theme = auto
+theme = dark:Black Metal (Immortal),light:Apple System Colors Light
+
+
+# makes nvim background extend to edge
+window-padding-color = extend
+
+macos-titlebar-style=native
+macos-secure-input-indication = true
+macos-icon-frame = plastic
+macos-icon = glass
+
+# needed if macos-icon = custom-style
+#macos-icon-ghost-color = white
+#macos-icon-screen-color = black
+
+auto-update = check
+
+# I use aerospace so don't need to bother with the window sizing
+#window-height = 90
+#window-width = 70
+
+# don't fade out split - divider = kelly green
+unfocused-split-opacity = 1
+split-divider-color = #4cbb17
